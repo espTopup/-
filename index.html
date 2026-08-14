@@ -8531,8 +8531,24 @@ window.addEventListener('load', () => {
             e.preventDefault();
         }
     });
+<script>
+    const card = document.getElementById('html-notification-permission-card');
+    if (card) card.classList.add('hidden');
+    
+    function checkAndShowNotificationPrompt() {
+        // আপনার বিদ্যমান কোড...
+    }
+
+    // আপনার বাকি সব ফাংশন...
+
+    document.addEventListener('contextmenu', e => e.preventDefault());
+    document.addEventListener('keydown', e => {
+        if (e.keyCode === 123 || (e.ctrlKey && e.shiftKey && (e.keyCode === 73 || e.keyCode === 74))) {
+            e.preventDefault();
+        }
+    });
 
 </script>
 
 </body>
-</html>>
+</html>
